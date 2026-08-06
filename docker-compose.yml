@@ -1,6 +1,3 @@
-version: '3'
-
-
 networks:
  net_transcendence:
   name: net_transcendence
