@@ -1,81 +1,83 @@
+**English** · [Français](README.fr.md)
+
 # 🏓 Transcendence — Pong Multiplayer Platform
 
-**Projet final du tronc commun de l'école 42 | Plateforme web de jeu en multijoueur temps réel**
+**Final project of the 42 School common core | Real-time multiplayer web game platform**
 
 ---
 
-## 📖 Vue d'ensemble
+## 📖 Overview
 
-**Transcendence** est le projet de validation final du tronc commun de l'école 42. L'objectif de ce projet est de concevoir et déployer une plateforme web complète permettant aux utilisateurs de s'affronter sur le jeu classique **Pong** en multijoueur et en ligne.
+**Transcendence** is the final project of the 42 School common core. Its goal is to design and deploy a complete web platform where users can play the classic game **Pong** against each other online.
 
-Le projet intègre une dimension sociale complète (chat, amis, statistiques) et un moteur de jeu en temps réel.
-
----
-
-## 🖼️ Aperçus
-
-![Partie Classique](readme-data/game-simple.png)
-*Partie de Pong classique en multijoueur temps réel*
-
-![Partie Customisée](readme-data/game-custom.png)
-*Mode de jeu personnalisé avec gestion d'obstacles et modificateurs de gameplay*
-
-![Configuration de la partie](readme-data/room-custom.png)
-*Salon d'attente et configuration détaillée des règles de la partie*
-
-![Arbre de Tournoi](readme-data/tournament.png)
-*Génération et suivi de l'arbre de tournoi multijoueur*
-
-![Lobby et Chat](readme-data/lobby-chat.png)
-*Lobby principal intégrant un système de messagerie instantanée*
-
-![Profil Joueur](readme-data/profile.png)
-*Profil utilisateur affichant les statistiques globales et l'historique des matchs*
+The project includes a full social side (chat, friends, statistics) and a real-time game engine.
 
 ---
 
-## ✨ Fonctionnalités
+## 🖼️ Previews
 
-### 🎮 Le Jeu (Pong)
-- ✅ **Multijoueur en ligne** — Affrontement en temps réel entre joueurs sur des machines différentes (cross-computer gameplay).
-- ✅ **Mode 2v2** — Des parties par équipes pour des affrontements plus dynamiques.
-- ✅ **Joueurs IA** — Possibilité d'affronter l'intelligence artificielle ou de jouer avec des bots dans son équipe.
-- ✅ **Personnalisation** — Sélection de multiples cartes (maps) et apparition de power-ups pendant les parties pour modifier le gameplay.
+![Classic game](readme-data/game-simple.png)
+*Classic real-time multiplayer Pong game*
 
-### 🌐 La Plateforme Web
-- 💬 **Chat en temps réel** — Système de messagerie instantanée intégré au site.
-- 👥 **Gestion sociale** — Système d'ajout d'amis, blocage d'utilisateurs et messagerie privée.
-- 🏆 **Statistiques & Succès** — Suivi des performances des joueurs et déblocage de succès (achievements) selon les actions en jeu.
-- ⚙️ **Stack technique** — Backend Django, interface utilisant la librairie Bootstrap, et persistance des données via une base PostgreSQL.
+![Custom game](readme-data/game-custom.png)
+*Custom game mode with obstacles and gameplay modifiers*
+
+![Game setup](readme-data/room-custom.png)
+*Waiting room with detailed game rule settings*
+
+![Tournament bracket](readme-data/tournament.png)
+*Generation and tracking of the multiplayer tournament bracket*
+
+![Lobby and chat](readme-data/lobby-chat.png)
+*Main lobby with instant messaging*
+
+![Player profile](readme-data/profile.png)
+*User profile showing overall statistics and match history*
 
 ---
 
-## 🚀 Installation & Utilisation
+## ✨ Features
 
-Le projet est entièrement conteneurisé pour faciliter son déploiement local.
+### 🎮 The Game (Pong)
+- ✅ **Online multiplayer** — Real-time matches between players on different computers.
+- ✅ **2v2 mode** — Team games for more dynamic matches.
+- ✅ **AI players** — Play against the AI or have bots on your team.
+- ✅ **Customization** — Multiple maps, and power-ups that appear during games to change the gameplay.
 
-### Prérequis
+### 🌐 The Web Platform
+- 💬 **Real-time chat** — Instant messaging built into the site.
+- 👥 **Social features** — Add friends, block users and send private messages.
+- 🏆 **Statistics & Achievements** — Player performance tracking and achievements unlocked by in-game actions.
+- ⚙️ **Tech stack** — Django backend, Bootstrap interface and PostgreSQL database.
+
+---
+
+## 🚀 Installation & Usage
+
+The project is fully containerized to make local deployment easy.
+
+### Requirements
 - **Docker** & **Docker Compose**
 - **Bash**
 
-### Lancement
+### Launch
 
-1. Exécutez le script de configuration pour générer votre environnement :
+1. Run the setup script to generate your environment:
 ```bash
 ./create_env.sh
-# (Renseignez les différents champs demandés de manière interactive lors de l'exécution du script).
+# (The script asks you to fill in the required fields interactively.)
 ```
 
-2. Lancez les conteneurs en arrière-plan avec Docker :
+2. Start the containers in the background with Docker:
 ```bash
 docker compose up -d
 ```
 
-3. Accédez à la plateforme depuis votre navigateur web :
+3. Open the platform in your web browser:
 👉 https://localhost:4200
 
-## 👥 Auteurs
+## 👥 Authors
 
-**Auguste Deroubaix** (agtdbx) 🔗 [GitHub](https://github.com/agtdbx) • 🎓 Étudiant 42</br>
-**Hugo De Min** (Bonchour) 🔗 [GitHub](https://github.com/Bonchour) • 🎓 Étudiant 42</br>
-**Liam Flandrinck** (LekaUila) 🔗 [GitHub](https://github.com/LekaUila) • 🎓 Étudiant 42
+**Auguste Deroubaix** (agtdbx) 🔗 [GitHub](https://github.com/agtdbx) • 🎓 42 Student</br>
+**Hugo De Min** (Bonchour) 🔗 [GitHub](https://github.com/Bonchour) • 🎓 42 Student</br>
+**Liam Flandrinck** (LekaUila) 🔗 [GitHub](https://github.com/LekaUila) • 🎓 42 Student
